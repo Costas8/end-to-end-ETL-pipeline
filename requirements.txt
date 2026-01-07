@@ -1,0 +1,15 @@
+pandas
+requests
+python-dotenv
+
+SQLAlchemy
+psycopg[binary]
+
+tenacity
+pydantic
+pydantic-settings
+PyYAML
+
+pyarrow
+
+pytest
